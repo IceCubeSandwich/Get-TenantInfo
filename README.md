@@ -8,7 +8,6 @@ federation state and ADFS endpoint.
 
 - PowerShell 7.0 or later (Linux, macOS or Windows)
 - Outbound HTTPS to `login.microsoftonline.com`
-- Nothing else — no modules, no sign-in, no API keys
 
 ## Usage
 
