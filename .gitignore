@@ -1,0 +1,11 @@
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# PowerShell tooling
+*.psd1.bak
+out/
