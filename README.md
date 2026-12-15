@@ -1,8 +1,5 @@
 # Get-TenantInfo
 
-Find the home Entra ID (Azure AD) tenant for an email address or domain — using only
-**unauthenticated, public Microsoft endpoints**. No account, no token, no module.
-
 This is a local replacement for the retired anonymous AADInternals OSINT page: you give it
 an email, it tells you which tenant owns that domain, plus the tenant's region, brand,
 federation state and ADFS endpoint.
