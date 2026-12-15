@@ -18,12 +18,6 @@ federation state and ADFS endpoint.
 ./Get-TenantInfo.ps1 -Email steve@megabigtech.com -Environment GCC
 ```
 
-If the script is not executable, run it through the interpreter instead:
-
-```powershell
-pwsh ./Get-TenantInfo.ps1 -Email steve@megabigtech.com
-```
-
 ### Example output
 
 ```
